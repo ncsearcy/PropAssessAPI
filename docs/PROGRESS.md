@@ -3,12 +3,12 @@
 Claude reads this at the start of each session and updates it at the end (`/wrap-session`).
 Tick items as they're merged. Hours are estimates from the plan vs. actuals logged.
 
-**Status:** Not started · **Current week:** 1 · **Hours logged:** 0 / 69–86
+**Status:** In progress (early start, ahead of the Jan 4 plan) · **Current week:** 1 · **Hours logged:** 1 / 69–86
 
 ## Week 1–2 · Jan 4 – Jan 17 · Setup + domain design (est. 8–10 h)
 
 - [ ] Install .NET SDK, Docker Desktop, `dotnet-ef`; confirm VS Code extensions in project profile
-- [ ] Create GitHub repo, `.gitignore`, `.editorconfig`, MIT license, README from template (stub)
+- [x] Create GitHub repo, `.gitignore`, `.editorconfig`, MIT license, README from template (stub)
 - [ ] Solution + projects (`Engine`, `Data`, `Api`, two test projects) building cleanly
 - [ ] `.vscode/extensions.json` and `launch.json` committed
 - [ ] Research one public jurisdiction's assessment/tax rules; note sources in `docs/`
@@ -91,3 +91,4 @@ Tick items as they're merged. Hours are estimates from the plan vs. actuals logg
 <!-- /wrap-session appends here, newest first -->
 | Date | Hours | Done | Next | Blockers |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | 1 | Repo created and pushed (`81984e6`): `.gitignore` (BUILD_PLAN.md and `.env` ignored), `.editorconfig`, MIT license, `.env.example`, README stub. Docs cleaned up: naming, .NET 11, employer name removed from CLAUDE.md. | Commit `.vscode/extensions.json` + `launch.json` | None. `docs/architecture.md` is empty: add a placeholder line or remove it |
